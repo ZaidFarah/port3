@@ -1,0 +1,1 @@
+/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/octomap_msgs/msg/Octomap.msg

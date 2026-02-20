@@ -1,0 +1,28 @@
+[0.026s] Invoking command in '/home/ntu-user/ros2_ws/build/pcl_conversions': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/pcl_conversions -- -j32 -l32
+[0.086s] [ 50%] Built target gtest_main
+[0.086s] [ 66%] Built target gtest
+[0.103s] [35m[1mConsolidate compiler generated dependencies of target pcl_conversions-test[0m
+[0.133s] [100%] Built target pcl_conversions-test
+[0.146s] Invoked command in '/home/ntu-user/ros2_ws/build/pcl_conversions' returned '0': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/pcl_conversions -- -j32 -l32
+[0.148s] Invoking command in '/home/ntu-user/ros2_ws/build/pcl_conversions': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/pcl_conversions
+[0.156s] -- Install configuration: ""
+[0.156s] -- Execute custom install script
+[0.157s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/include/pcl_conversions/pcl_conversions/pcl_conversions.h
+[0.157s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/ament_index/resource_index/package_run_dependencies/pcl_conversions
+[0.157s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/ament_index/resource_index/parent_prefix_path/pcl_conversions
+[0.157s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/environment/ament_prefix_path.sh
+[0.158s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/environment/ament_prefix_path.dsv
+[0.158s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/environment/path.sh
+[0.158s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/environment/path.dsv
+[0.158s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/local_setup.bash
+[0.158s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/local_setup.sh
+[0.159s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/local_setup.zsh
+[0.159s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/local_setup.dsv
+[0.159s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/package.dsv
+[0.170s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/ament_index/resource_index/packages/pcl_conversions
+[0.170s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.170s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.170s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake
+[0.171s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/cmake/pcl_conversionsConfig-version.cmake
+[0.171s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/package.xml
+[0.174s] Invoked command in '/home/ntu-user/ros2_ws/build/pcl_conversions' returned '0': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/pcl_conversions

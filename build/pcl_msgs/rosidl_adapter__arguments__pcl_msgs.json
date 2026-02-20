@@ -1,0 +1,10 @@
+{
+  "package_name": "pcl_msgs",
+  "non_idl_tuples": [
+    "/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/pcl_msgs:msg/ModelCoefficients.msg",
+    "/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/pcl_msgs:msg/PointIndices.msg",
+    "/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/pcl_msgs:msg/PolygonMesh.msg",
+    "/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/pcl_msgs:msg/Vertices.msg",
+    "/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/pcl_msgs:srv/UpdateFilename.srv"
+  ]
+}

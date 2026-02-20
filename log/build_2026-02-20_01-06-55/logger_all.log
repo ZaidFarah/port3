@@ -1,0 +1,409 @@
+[0.111s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'ntu_robotsim', 'odom_to_tf_ros2', 'octomap_server2', '--symlink-install']
+[0.111s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['ntu_robotsim', 'odom_to_tf_ros2', 'octomap_server2'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f23cda8b460>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f23cdc4c940>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f23cdc4c940>>)
+[0.280s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.281s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ntu-user/ros2_ws'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extensions ['ignore', 'ignore_ament_install']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'ignore'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'ignore_ament_install'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extensions ['colcon_pkg']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'colcon_pkg'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extensions ['colcon_meta']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'colcon_meta'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extensions ['ros']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'ros'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extensions ['cmake', 'python']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'cmake'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'python'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extensions ['python_setup_py']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2) by extension 'python_setup_py'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extensions ['ignore', 'ignore_ament_install']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extension 'ignore'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extension 'ignore_ament_install'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extensions ['colcon_pkg']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extension 'colcon_pkg'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extensions ['colcon_meta']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extension 'colcon_meta'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extensions ['ros']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_nav2/ntu_robotsim) by extension 'ros'
+[0.298s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_nav2/ntu_robotsim' with type 'ros.ament_cmake' and name 'ntu_robotsim'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'ignore_ament_install'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extensions ['colcon_pkg']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'colcon_pkg'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extensions ['colcon_meta']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'colcon_meta'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extensions ['ros']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'ros'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extensions ['cmake', 'python']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'cmake'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'python'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extensions ['python_setup_py']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap) by extension 'python_setup_py'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'ignore_ament_install'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extensions ['colcon_pkg']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'colcon_pkg'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extensions ['colcon_meta']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'colcon_meta'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extensions ['ros']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'ros'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extensions ['cmake', 'python']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'cmake'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'python'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extensions ['python_setup_py']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/launch) by extension 'python_setup_py'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extensions ['ignore', 'ignore_ament_install']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extension 'ignore'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extension 'ignore_ament_install'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extensions ['colcon_pkg']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extension 'colcon_pkg'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extensions ['colcon_meta']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extension 'colcon_meta'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extensions ['ros']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/ntu_robotsim_octomap) by extension 'ros'
+[0.300s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/ntu_robotsim_octomap' with type 'ros.ament_cmake' and name 'ntu_robotsim_octomap'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'ignore_ament_install'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extensions ['colcon_pkg']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'colcon_pkg'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extensions ['colcon_meta']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'colcon_meta'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extensions ['ros']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'ros'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extensions ['cmake', 'python']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'cmake'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'python'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extensions ['python_setup_py']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2) by extension 'python_setup_py'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extension 'ignore_ament_install'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extensions ['colcon_pkg']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extension 'colcon_pkg'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extensions ['colcon_meta']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extension 'colcon_meta'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extensions ['ros']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_msgs) by extension 'ros'
+[0.301s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/octomap2/octomap_msgs' with type 'ros.ament_cmake' and name 'octomap_msgs'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extensions ['ignore', 'ignore_ament_install']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extension 'ignore'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extension 'ignore_ament_install'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extensions ['colcon_pkg']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extension 'colcon_pkg'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extensions ['colcon_meta']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extension 'colcon_meta'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extensions ['ros']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/octomap_server2) by extension 'ros'
+[0.302s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/octomap2/octomap_server2' with type 'ros.ament_cmake' and name 'octomap_server2'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extension 'ignore_ament_install'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extensions ['colcon_pkg']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extension 'colcon_pkg'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extensions ['colcon_meta']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extension 'colcon_meta'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extensions ['ros']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/pcl_msgs) by extension 'ros'
+[0.303s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/octomap2/pcl_msgs' with type 'ros.ament_cmake' and name 'pcl_msgs'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extensions ['ignore', 'ignore_ament_install']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'ignore'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'ignore_ament_install'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extensions ['colcon_pkg']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'colcon_pkg'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extensions ['colcon_meta']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'colcon_meta'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extensions ['ros']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'ros'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extensions ['cmake', 'python']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'cmake'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'python'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extensions ['python_setup_py']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl) by extension 'python_setup_py'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extensions ['ignore', 'ignore_ament_install']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extension 'ignore'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extension 'ignore_ament_install'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extensions ['colcon_pkg']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extension 'colcon_pkg'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extensions ['colcon_meta']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extension 'colcon_meta'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extensions ['ros']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions) by extension 'ros'
+[0.305s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions' with type 'ros.ament_cmake' and name 'pcl_conversions'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extension 'ignore'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extension 'ignore_ament_install'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extensions ['colcon_pkg']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extension 'colcon_pkg'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extensions ['colcon_meta']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extension 'colcon_meta'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extensions ['ros']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros) by extension 'ros'
+[0.306s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros' with type 'ros.ament_cmake' and name 'pcl_ros'
+[0.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extensions ['ignore', 'ignore_ament_install']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extension 'ignore'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extension 'ignore_ament_install'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extensions ['colcon_pkg']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extension 'colcon_pkg'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extensions ['colcon_meta']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extension 'colcon_meta'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extensions ['ros']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl) by extension 'ros'
+[0.307s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl' with type 'ros.ament_cmake' and name 'perception_pcl'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extension 'ignore'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extension 'ignore_ament_install'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extensions ['colcon_pkg']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extension 'colcon_pkg'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extensions ['colcon_meta']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extension 'colcon_meta'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extensions ['ros']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntu_robotsim_octomap/odom_to_tf_ros2) by extension 'ros'
+[0.308s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntu_robotsim_octomap/odom_to_tf_ros2' with type 'ros.ament_cmake' and name 'odom_to_tf_ros2'
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.342s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ntu_robotsim_octomap' in 'src/ntu_robotsim_octomap/ntu_robotsim_octomap'
+[0.342s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'octomap_msgs' in 'src/ntu_robotsim_octomap/octomap2/octomap_msgs'
+[0.342s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'pcl_msgs' in 'src/ntu_robotsim_octomap/octomap2/pcl_msgs'
+[0.342s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'pcl_conversions' in 'src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_conversions'
+[0.342s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'pcl_ros' in 'src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros'
+[0.342s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'perception_pcl' in 'src/ntu_robotsim_octomap/octomap2/perception_pcl/perception_pcl'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'cmake_target' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'cmake_clean_first' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'cmake_force_configure' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'ament_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'ntu_robotsim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.342s] DEBUG:colcon.colcon_core.verb:Building package 'ntu_robotsim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu-user/ros2_ws/build/ntu_robotsim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu-user/ros2_ws/install/ntu_robotsim', 'merge_install': False, 'path': '/home/ntu-user/ros2_ws/src/ntu_robotsim_nav2/ntu_robotsim', 'symlink_install': True, 'test_result_base': None}
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'cmake_target' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'odom_to_tf_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'odom_to_tf_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu-user/ros2_ws/build/odom_to_tf_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2', 'merge_install': False, 'path': '/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/odom_to_tf_ros2', 'symlink_install': True, 'test_result_base': None}
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'cmake_target' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'octomap_server2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'octomap_server2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu-user/ros2_ws/build/octomap_server2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu-user/ros2_ws/install/octomap_server2', 'merge_install': False, 'path': '/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/octomap_server2', 'symlink_install': True, 'test_result_base': None}
+[0.343s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.345s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.345s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ntu-user/ros2_ws/src/ntu_robotsim_nav2/ntu_robotsim' with build type 'ament_cmake'
+[0.345s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ntu-user/ros2_ws/src/ntu_robotsim_nav2/ntu_robotsim'
+[0.348s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.349s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.349s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.356s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/odom_to_tf_ros2' with build type 'ament_cmake'
+[0.356s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/odom_to_tf_ros2'
+[0.356s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.356s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.362s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/octomap_server2' with build type 'ament_cmake'
+[0.362s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/octomap_server2'
+[0.362s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.362s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ntu-user/ros2_ws/build/ntu_robotsim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/ntu_robotsim -- -j32 -l32
+[0.380s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ntu-user/ros2_ws/build/odom_to_tf_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/odom_to_tf_ros2 -- -j32 -l32
+[0.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ntu-user/ros2_ws/build/octomap_server2': CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/home/ntu-user/ros2_ws/install/octomap_msgs:/home/ntu-user/ros2_ws/install/perception_pcl:/home/ntu-user/ros2_ws/install/pcl_ros:/home/ntu-user/ros2_ws/install/octomap_server2:/home/ntu-user/ros2_ws/install/odom_to_tf_ros2:/home/ntu-user/ros2_ws/install/ntu_robotsim_octomap:/home/ntu-user/ros2_ws/install/ntu_robotsim:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:/home/ntu-user/ros2_ws/install/octomap_msgs/lib:/home/ntu-user/ros2_ws/install/pcl_ros/lib:/home/ntu-user/ros2_ws/install/octomap_server2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/octomap_server2 -- -j32 -l32
+[0.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ntu-user/ros2_ws/build/ntu_robotsim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/ntu_robotsim -- -j32 -l32
+[0.429s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ntu-user/ros2_ws/build/ntu_robotsim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/ntu_robotsim
+[0.462s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ntu-user/ros2_ws/build/odom_to_tf_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/odom_to_tf_ros2 -- -j32 -l32
+[0.462s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ntu-user/ros2_ws/build/odom_to_tf_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/odom_to_tf_ros2
+[0.490s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ntu-user/ros2_ws/build/octomap_server2' returned '0': CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/home/ntu-user/ros2_ws/install/octomap_msgs:/home/ntu-user/ros2_ws/install/perception_pcl:/home/ntu-user/ros2_ws/install/pcl_ros:/home/ntu-user/ros2_ws/install/octomap_server2:/home/ntu-user/ros2_ws/install/odom_to_tf_ros2:/home/ntu-user/ros2_ws/install/ntu_robotsim_octomap:/home/ntu-user/ros2_ws/install/ntu_robotsim:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:/home/ntu-user/ros2_ws/install/octomap_msgs/lib:/home/ntu-user/ros2_ws/install/pcl_ros/lib:/home/ntu-user/ros2_ws/install/octomap_server2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/octomap_server2 -- -j32 -l32
+[0.493s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ntu-user/ros2_ws/build/octomap_server2': CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/home/ntu-user/ros2_ws/install/octomap_msgs:/home/ntu-user/ros2_ws/install/perception_pcl:/home/ntu-user/ros2_ws/install/pcl_ros:/home/ntu-user/ros2_ws/install/octomap_server2:/home/ntu-user/ros2_ws/install/odom_to_tf_ros2:/home/ntu-user/ros2_ws/install/ntu_robotsim_octomap:/home/ntu-user/ros2_ws/install/ntu_robotsim:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:/home/ntu-user/ros2_ws/install/octomap_msgs/lib:/home/ntu-user/ros2_ws/install/pcl_ros/lib:/home/ntu-user/ros2_ws/install/octomap_server2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/octomap_server2
+[0.496s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(odom_to_tf_ros2)
+[0.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ntu-user/ros2_ws/build/odom_to_tf_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/odom_to_tf_ros2
+[0.499s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2' for CMake module files
+[0.499s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2' for CMake config files
+[0.500s] Level 1:colcon.colcon_core.shell:create_environment_hook('odom_to_tf_ros2', 'cmake_prefix_path')
+[0.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/hook/cmake_prefix_path.ps1'
+[0.501s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/hook/cmake_prefix_path.dsv'
+[0.501s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/hook/cmake_prefix_path.sh'
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/lib'
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/bin'
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/lib/pkgconfig/odom_to_tf_ros2.pc'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/lib/python3.10/site-packages'
+[0.506s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/bin'
+[0.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.ps1'
+[0.509s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.dsv'
+[0.509s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.sh'
+[0.510s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.bash'
+[0.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.zsh'
+[0.511s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/colcon-core/packages/odom_to_tf_ros2)
+[0.512s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(odom_to_tf_ros2)
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2' for CMake module files
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2' for CMake config files
+[0.512s] Level 1:colcon.colcon_core.shell:create_environment_hook('odom_to_tf_ros2', 'cmake_prefix_path')
+[0.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/hook/cmake_prefix_path.ps1'
+[0.513s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/hook/cmake_prefix_path.dsv'
+[0.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/hook/cmake_prefix_path.sh'
+[0.514s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/lib'
+[0.514s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/bin'
+[0.514s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/lib/pkgconfig/odom_to_tf_ros2.pc'
+[0.514s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/lib/python3.10/site-packages'
+[0.514s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/bin'
+[0.515s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.ps1'
+[0.515s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.dsv'
+[0.515s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.sh'
+[0.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.bash'
+[0.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/odom_to_tf_ros2/package.zsh'
+[0.518s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ntu-user/ros2_ws/install/odom_to_tf_ros2/share/colcon-core/packages/odom_to_tf_ros2)
+[0.519s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ntu_robotsim)
+[0.520s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim' for CMake module files
+[0.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ntu-user/ros2_ws/build/ntu_robotsim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/ntu_robotsim
+[0.521s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim' for CMake config files
+[0.522s] Level 1:colcon.colcon_core.shell:create_environment_hook('ntu_robotsim', 'cmake_prefix_path')
+[0.522s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/hook/cmake_prefix_path.ps1'
+[0.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/hook/cmake_prefix_path.dsv'
+[0.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/hook/cmake_prefix_path.sh'
+[0.523s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/lib'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/bin'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/lib/pkgconfig/ntu_robotsim.pc'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/lib/python3.10/site-packages'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/bin'
+[0.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.ps1'
+[0.524s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.dsv'
+[0.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.sh'
+[0.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.bash'
+[0.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.zsh'
+[0.526s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ntu-user/ros2_ws/install/ntu_robotsim/share/colcon-core/packages/ntu_robotsim)
+[0.526s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ntu_robotsim)
+[0.527s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim' for CMake module files
+[0.527s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim' for CMake config files
+[0.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('ntu_robotsim', 'cmake_prefix_path')
+[0.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/hook/cmake_prefix_path.ps1'
+[0.528s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/hook/cmake_prefix_path.dsv'
+[0.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/hook/cmake_prefix_path.sh'
+[0.529s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/lib'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/bin'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/lib/pkgconfig/ntu_robotsim.pc'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/lib/python3.10/site-packages'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/ntu_robotsim/bin'
+[0.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.ps1'
+[0.531s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.dsv'
+[0.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.sh'
+[0.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.bash'
+[0.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/ntu_robotsim/share/ntu_robotsim/package.zsh'
+[0.532s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ntu-user/ros2_ws/install/ntu_robotsim/share/colcon-core/packages/ntu_robotsim)
+[0.534s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(octomap_server2)
+[0.535s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2' for CMake module files
+[0.535s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ntu-user/ros2_ws/build/octomap_server2' returned '0': CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/home/ntu-user/ros2_ws/install/octomap_msgs:/home/ntu-user/ros2_ws/install/perception_pcl:/home/ntu-user/ros2_ws/install/pcl_ros:/home/ntu-user/ros2_ws/install/octomap_server2:/home/ntu-user/ros2_ws/install/odom_to_tf_ros2:/home/ntu-user/ros2_ws/install/ntu_robotsim_octomap:/home/ntu-user/ros2_ws/install/ntu_robotsim:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:/home/ntu-user/ros2_ws/install/octomap_msgs/lib:/home/ntu-user/ros2_ws/install/pcl_ros/lib:/home/ntu-user/ros2_ws/install/octomap_server2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/octomap_server2
+[0.536s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2' for CMake config files
+[0.536s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_server2', 'cmake_prefix_path')
+[0.537s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/cmake_prefix_path.ps1'
+[0.537s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/cmake_prefix_path.dsv'
+[0.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/cmake_prefix_path.sh'
+[0.538s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/lib'
+[0.538s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_server2', 'ld_library_path_lib')
+[0.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/ld_library_path_lib.ps1'
+[0.539s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/ld_library_path_lib.dsv'
+[0.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/ld_library_path_lib.sh'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/bin'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/lib/pkgconfig/octomap_server2.pc'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/lib/python3.10/site-packages'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/bin'
+[0.540s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.ps1'
+[0.541s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.dsv'
+[0.541s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.sh'
+[0.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.bash'
+[0.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.zsh'
+[0.542s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ntu-user/ros2_ws/install/octomap_server2/share/colcon-core/packages/octomap_server2)
+[0.543s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(octomap_server2)
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2' for CMake module files
+[0.544s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2' for CMake config files
+[0.544s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_server2', 'cmake_prefix_path')
+[0.544s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/cmake_prefix_path.ps1'
+[0.544s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/cmake_prefix_path.dsv'
+[0.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/cmake_prefix_path.sh'
+[0.545s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/lib'
+[0.545s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_server2', 'ld_library_path_lib')
+[0.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/ld_library_path_lib.ps1'
+[0.546s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/ld_library_path_lib.dsv'
+[0.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/hook/ld_library_path_lib.sh'
+[0.546s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/bin'
+[0.547s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/lib/pkgconfig/octomap_server2.pc'
+[0.547s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/lib/python3.10/site-packages'
+[0.547s] Level 1:colcon.colcon_core.environment:checking '/home/ntu-user/ros2_ws/install/octomap_server2/bin'
+[0.547s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.ps1'
+[0.547s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.dsv'
+[0.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.sh'
+[0.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.bash'
+[0.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/ntu-user/ros2_ws/install/octomap_server2/share/octomap_server2/package.zsh'
+[0.549s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ntu-user/ros2_ws/install/octomap_server2/share/colcon-core/packages/octomap_server2)
+[0.549s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.550s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.550s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.550s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.555s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[0.556s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.556s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.556s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.562s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.562s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ntu-user/ros2_ws/install/local_setup.ps1'
+[0.563s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ntu-user/ros2_ws/install/_local_setup_util_ps1.py'
+[0.564s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ntu-user/ros2_ws/install/setup.ps1'
+[0.565s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ntu-user/ros2_ws/install/local_setup.sh'
+[0.566s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ntu-user/ros2_ws/install/_local_setup_util_sh.py'
+[0.567s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ntu-user/ros2_ws/install/setup.sh'
+[0.568s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ntu-user/ros2_ws/install/local_setup.bash'
+[0.568s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ntu-user/ros2_ws/install/setup.bash'
+[0.569s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ntu-user/ros2_ws/install/local_setup.zsh'
+[0.570s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ntu-user/ros2_ws/install/setup.zsh'

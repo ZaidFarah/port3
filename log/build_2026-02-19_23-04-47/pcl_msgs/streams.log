@@ -1,0 +1,241 @@
+[0.036s] Invoking command in '/home/ntu-user/ros2_ws/build/pcl_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/pcl_msgs -- -j32 -l32
+[0.064s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.183s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.190s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.192s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.194s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.229s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.252s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.601s] -- Found ament_cmake_cppcheck: 0.12.11 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[0.602s] -- Found ament_cmake_cpplint: 0.12.11 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[0.603s] -- Found ament_cmake_uncrustify: 0.12.11 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[0.604s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.888s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.291s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.315s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.339s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.339s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.339s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.398s] -- Found ament_cmake_flake8: 0.12.11 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[1.398s] -- Found ament_cmake_pep257: 0.12.11 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[1.409s] -- Configuring done
+[1.461s] -- Generating done
+[1.476s] -- Build files have been written to: /home/ntu-user/ros2_ws/build/pcl_msgs
+[1.503s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_generator_c[0m
+[1.515s] [  1%] Built target pcl_msgs__cpp
+[1.516s] [ 12%] Built target pcl_msgs__rosidl_generator_c
+[1.520s] [ 12%] Built target ament_cmake_python_symlink_pcl_msgs
+[1.527s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_introspection_cpp[0m
+[1.528s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[1.528s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_cpp[0m
+[1.530s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_c[0m
+[1.531s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_introspection_c[0m
+[1.531s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_fastrtps_c[0m
+[1.543s] [ 23%] Built target pcl_msgs__rosidl_typesupport_c
+[1.543s] [ 52%] Built target pcl_msgs__rosidl_typesupport_fastrtps_cpp
+[1.544s] [ 52%] Built target pcl_msgs__rosidl_typesupport_introspection_cpp
+[1.544s] [ 57%] Built target pcl_msgs__rosidl_typesupport_introspection_c
+[1.545s] [ 68%] Built target pcl_msgs__rosidl_typesupport_cpp
+[1.549s] [ 79%] Built target pcl_msgs__rosidl_typesupport_fastrtps_c
+[1.568s] [ 79%] Built target pcl_msgs
+[1.588s] [ 80%] Built target pcl_msgs__py
+[1.599s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_generator_py[0m
+[1.614s] [ 90%] Built target pcl_msgs__rosidl_generator_py
+[1.624s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[1.624s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[1.624s] [35m[1mConsolidate compiler generated dependencies of target pcl_msgs__rosidl_typesupport_c__pyext[0m
+[1.636s] [100%] Built target pcl_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.636s] [100%] Built target pcl_msgs__rosidl_typesupport_introspection_c__pyext
+[1.636s] [100%] Built target pcl_msgs__rosidl_typesupport_c__pyext
+[1.744s] running egg_info
+[1.744s] writing pcl_msgs.egg-info/PKG-INFO
+[1.745s] writing dependency_links to pcl_msgs.egg-info/dependency_links.txt
+[1.745s] writing top-level names to pcl_msgs.egg-info/top_level.txt
+[1.747s] reading manifest file 'pcl_msgs.egg-info/SOURCES.txt'
+[1.747s] writing manifest file 'pcl_msgs.egg-info/SOURCES.txt'
+[1.772s] [100%] Built target ament_cmake_python_build_pcl_msgs_egg
+[1.786s] Invoked command in '/home/ntu-user/ros2_ws/build/pcl_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/pcl_msgs -- -j32 -l32
+[1.787s] Invoking command in '/home/ntu-user/ros2_ws/build/pcl_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/pcl_msgs
+[1.795s] -- Install configuration: ""
+[1.795s] -- Execute custom install script
+[1.798s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/ament_index/resource_index/rosidl_interfaces/pcl_msgs
+[1.810s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__functions.h
+[1.819s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__struct.h
+[1.829s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__type_support.h
+[1.837s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__functions.h
+[1.846s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__struct.h
+[1.855s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__type_support.h
+[1.865s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__functions.h
+[1.874s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__struct.h
+[1.884s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__type_support.h
+[1.893s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__functions.h
+[1.902s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__struct.h
+[1.911s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__type_support.h
+[1.920s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/model_coefficients.h
+[1.929s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/point_indices.h
+[1.938s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/polygon_mesh.h
+[1.947s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.955s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/vertices.h
+[1.965s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__functions.h
+[1.974s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__struct.h
+[1.983s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__type_support.h
+[1.992s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/update_filename.h
+[2.001s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/library_path.sh
+[2.010s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/library_path.dsv
+[2.019s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__rosidl_typesupport_fastrtps_c.h
+[2.027s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__rosidl_typesupport_fastrtps_c.h
+[2.036s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__rosidl_typesupport_fastrtps_c.h
+[2.045s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__rosidl_typesupport_fastrtps_c.h
+[2.054s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.063s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__rosidl_typesupport_fastrtps_c.h
+[2.072s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__rosidl_typesupport_introspection_c.h
+[2.080s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__rosidl_typesupport_introspection_c.h
+[2.089s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__rosidl_typesupport_introspection_c.h
+[2.098s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__rosidl_typesupport_introspection_c.h
+[2.107s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.115s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__rosidl_typesupport_introspection_c.h
+[2.124s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__builder.hpp
+[2.133s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__struct.hpp
+[2.142s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__traits.hpp
+[2.152s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__type_support.hpp
+[2.161s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__builder.hpp
+[2.170s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__struct.hpp
+[2.180s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__traits.hpp
+[2.188s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__type_support.hpp
+[2.197s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__builder.hpp
+[2.206s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__struct.hpp
+[2.215s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__traits.hpp
+[2.224s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__type_support.hpp
+[2.233s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__builder.hpp
+[2.241s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__struct.hpp
+[2.250s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__traits.hpp
+[2.259s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__type_support.hpp
+[2.268s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/model_coefficients.hpp
+[2.277s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/point_indices.hpp
+[2.286s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/polygon_mesh.hpp
+[2.295s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.304s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/vertices.hpp
+[2.312s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__builder.hpp
+[2.321s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__struct.hpp
+[2.330s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__traits.hpp
+[2.339s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__type_support.hpp
+[2.347s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/update_filename.hpp
+[2.356s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__rosidl_typesupport_fastrtps_cpp.hpp
+[2.365s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__rosidl_typesupport_fastrtps_cpp.hpp
+[2.374s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__rosidl_typesupport_fastrtps_cpp.hpp
+[2.383s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__rosidl_typesupport_fastrtps_cpp.hpp
+[2.392s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.401s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__rosidl_typesupport_fastrtps_cpp.hpp
+[2.410s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/model_coefficients__rosidl_typesupport_introspection_cpp.hpp
+[2.419s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/point_indices__rosidl_typesupport_introspection_cpp.hpp
+[2.427s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/polygon_mesh__rosidl_typesupport_introspection_cpp.hpp
+[2.436s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/msg/detail/vertices__rosidl_typesupport_introspection_cpp.hpp
+[2.444s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/include/pcl_msgs/pcl_msgs/srv/detail/update_filename__rosidl_typesupport_introspection_cpp.hpp
+[2.454s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/pythonpath.sh
+[2.463s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/pythonpath.dsv
+[2.476s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[2.485s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[2.494s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[2.503s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[2.512s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/__init__.py
+[2.521s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/_pcl_msgs_s.ep.rosidl_typesupport_c.c
+[2.529s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/_pcl_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.540s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/_pcl_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[2.549s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/libpcl_msgs__rosidl_generator_py.so
+[2.558s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/__init__.py
+[2.566s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_model_coefficients.py
+[2.576s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_model_coefficients_s.c
+[2.585s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_point_indices.py
+[2.593s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_point_indices_s.c
+[2.602s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_polygon_mesh.py
+[2.611s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_polygon_mesh_s.c
+[2.619s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_vertices.py
+[2.628s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_vertices_s.c
+[2.637s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/pcl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.646s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/pcl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.655s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/pcl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.665s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/srv/__init__.py
+[2.674s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/srv/_update_filename.py
+[2.683s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/srv/_update_filename_s.c
+[2.692s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/pcl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.692s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/pcl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.693s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/pcl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.693s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/ModelCoefficients.idl
+[2.702s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/PointIndices.idl
+[2.710s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/PolygonMesh.idl
+[2.719s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/Vertices.idl
+[2.728s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/srv/UpdateFilename.idl
+[2.737s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/ModelCoefficients.msg
+[2.746s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/PointIndices.msg
+[2.755s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/PolygonMesh.msg
+[2.764s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/msg/Vertices.msg
+[2.773s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/srv/UpdateFilename.srv
+[2.782s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/srv/UpdateFilename_Request.msg
+[2.791s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/srv/UpdateFilename_Response.msg
+[2.801s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/ament_index/resource_index/package_run_dependencies/pcl_msgs
+[2.810s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/ament_index/resource_index/parent_prefix_path/pcl_msgs
+[2.819s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/ament_prefix_path.sh
+[2.828s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/ament_prefix_path.dsv
+[2.838s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/path.sh
+[2.847s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/environment/path.dsv
+[2.856s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/local_setup.bash
+[2.865s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/local_setup.sh
+[2.874s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/local_setup.zsh
+[2.883s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/local_setup.dsv
+[2.892s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/package.dsv
+[2.902s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/ament_index/resource_index/packages/pcl_msgs
+[2.911s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/rosidl_cmake-extras.cmake
+[2.920s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.930s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.939s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[2.948s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[2.957s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.966s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.975s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgsConfig.cmake
+[2.984s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgsConfig-version.cmake
+[2.993s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/package.xml
+[3.002s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_generator_c.so
+[3.003s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_generator_c.so" to ""
+[3.003s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_fastrtps_c.so
+[3.003s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[3.003s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_introspection_c.so
+[3.003s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_introspection_c.so" to ""
+[3.004s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_c.so
+[3.004s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_c.so" to ""
+[3.004s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.004s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.005s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_introspection_cpp.so
+[3.005s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[3.005s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_cpp.so
+[3.005s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_typesupport_cpp.so" to ""
+[3.040s] Listing '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs'...
+[3.040s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/__init__.py'...
+[3.040s] Listing '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg'...
+[3.040s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/__init__.py'...
+[3.041s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_model_coefficients.py'...
+[3.041s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_point_indices.py'...
+[3.041s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_polygon_mesh.py'...
+[3.041s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/msg/_vertices.py'...
+[3.041s] Listing '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/srv'...
+[3.041s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/srv/__init__.py'...
+[3.041s] Compiling '/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages/pcl_msgs/srv/_update_filename.py'...
+[3.044s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_generator_py.so
+[3.045s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_msgs/lib/libpcl_msgs__rosidl_generator_py.so" to ""
+[3.045s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_generator_cExport.cmake
+[3.045s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_generator_cExport-noconfig.cmake
+[3.045s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[3.046s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.046s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.046s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.046s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_cExport.cmake
+[3.047s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[3.047s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_generator_cppExport.cmake
+[3.047s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.047s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.047s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[3.047s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.048s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_cppExport.cmake
+[3.048s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/pcl_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[3.048s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_generator_pyExport.cmake
+[3.048s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_msgs/share/pcl_msgs/cmake/export_pcl_msgs__rosidl_generator_pyExport-noconfig.cmake
+[3.052s] Invoked command in '/home/ntu-user/ros2_ws/build/pcl_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/pcl_msgs

@@ -1,0 +1,4 @@
+source;share/portfolio3_pkg/local_setup.bash
+source;share/portfolio3_pkg/local_setup.dsv
+source;share/portfolio3_pkg/local_setup.sh
+source;share/portfolio3_pkg/local_setup.zsh

@@ -1,0 +1,4 @@
+Invoking command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap -- -j32 -l32
+Invoked command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap -- -j32 -l32
+Invoking command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap
+Invoked command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "octomap_msgs__py",
+		"source" : "/home/ntu-user/ros2_ws/build/octomap_msgs/octomap_msgs__py"
+	}
+}

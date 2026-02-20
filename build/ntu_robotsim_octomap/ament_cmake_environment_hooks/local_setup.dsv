@@ -1,0 +1,3 @@
+source;share/ntu_robotsim_octomap/environment/ament_prefix_path.sh
+source;share/ntu_robotsim_octomap/environment/path.sh
+source;share/ntu_robotsim_octomap/environment/gz_sim_resource_path.dsv

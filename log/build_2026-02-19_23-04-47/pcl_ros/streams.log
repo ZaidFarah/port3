@@ -1,0 +1,179 @@
+[0.013s] Invoking command in '/home/ntu-user/ros2_ws/build/pcl_ros': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/pcl_ros -- -j32 -l32
+[0.058s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.138s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.601s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.607s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.765s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.767s] -- Found Qhull version 8.0.2
+[0.933s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.058s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.068s] -- Found pcl_conversions: 2.6.2 (/home/ntu-user/ros2_ws/install/pcl_conversions/share/pcl_conversions/cmake)
+[1.097s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.100s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.107s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.118s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.131s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.162s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.163s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.376s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.470s] -- Found rclcpp_components: 16.0.11 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.489s] -- Found tf2: 0.25.12 (/opt/ros/humble/share/tf2/cmake)
+[1.493s] -- Found tf2_eigen: 0.25.12 (/opt/ros/humble/share/tf2_eigen/cmake)
+[1.552s] -- Found tf2_geometry_msgs: 0.25.12 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.555s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.556s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.604s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.252s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.253s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ntu-user/ros2_ws/src/ntu_robotsim_octomap/octomap2/perception_pcl/pcl_ros/include>
+[5.253s] -- Configured cppcheck exclude dirs and/or files: 
+[5.261s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[5.261s] -- Configured cpplint exclude dirs and/or files: 
+[5.262s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.265s] -- Added test 'lint_cmake' to check CMake code style
+[5.266s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.274s] -- Added test 'uncrustify' to check C / C++ code style
+[5.274s] -- Configured uncrustify additional arguments: 
+[5.275s] -- Added test 'xmllint' to check XML markup files
+[5.278s] -- Configuring done
+[5.448s] -- Generating done
+[5.479s] -- Build files have been written to: /home/ntu-user/ros2_ws/build/pcl_ros
+[5.517s] [35m[1mConsolidate compiler generated dependencies of target filter_radius_outlier_removal_node[0m
+[5.518s] [35m[1mConsolidate compiler generated dependencies of target pcl_ros_tf[0m
+[5.519s] [35m[1mConsolidate compiler generated dependencies of target filter_voxel_grid_node[0m
+[5.519s] [35m[1mConsolidate compiler generated dependencies of target filter_crop_box_node[0m
+[5.519s] [35m[1mConsolidate compiler generated dependencies of target filter_extract_indices_node[0m
+[5.519s] [35m[1mConsolidate compiler generated dependencies of target filter_passthrough_node[0m
+[5.520s] [35m[1mConsolidate compiler generated dependencies of target filter_statistical_outlier_removal_node[0m
+[5.520s] [35m[1mConsolidate compiler generated dependencies of target filter_project_inliers_node[0m
+[5.521s] [35m[1mConsolidate compiler generated dependencies of target dummy_topics[0m
+[5.521s] [35m[1mConsolidate compiler generated dependencies of target pointcloud_to_pcd[0m
+[5.521s] [35m[1mConsolidate compiler generated dependencies of target pcd_to_pointcloud[0m
+[5.522s] [35m[1mConsolidate compiler generated dependencies of target pcd_to_pointcloud_lib[0m
+[5.524s] [35m[1mConsolidate compiler generated dependencies of target pointcloud_to_pcd_lib[0m
+[5.538s] [  5%] Built target filter_radius_outlier_removal_node
+[5.538s] [ 11%] Built target filter_voxel_grid_node
+[5.540s] [ 22%] Built target filter_crop_box_node
+[5.540s] [ 22%] Built target filter_extract_indices_node
+[5.541s] [ 28%] Built target filter_statistical_outlier_removal_node
+[5.541s] [ 34%] Built target filter_passthrough_node
+[5.542s] [ 40%] Built target pcd_to_pointcloud
+[5.543s] [ 45%] Built target filter_project_inliers_node
+[5.546s] [ 51%] Built target pointcloud_to_pcd
+[5.550s] [ 54%] [32mBuilding CXX object CMakeFiles/pcl_ros_tf.dir/src/transforms.cpp.o[0m
+[5.552s] [ 57%] [32mBuilding CXX object tests/filters/CMakeFiles/dummy_topics.dir/dummy_topics.cpp.o[0m
+[5.553s] [ 60%] [32mBuilding CXX object CMakeFiles/pcd_to_pointcloud_lib.dir/tools/pcd_to_pointcloud.cpp.o[0m
+[5.555s] [ 62%] [32mBuilding CXX object CMakeFiles/pointcloud_to_pcd_lib.dir/tools/pointcloud_to_pcd.cpp.o[0m
+[11.151s] [ 65%] [32m[1mLinking CXX shared library libpcd_to_pointcloud_lib.so[0m
+[11.559s] [ 65%] Built target pcd_to_pointcloud_lib
+[11.928s] [ 68%] [32m[1mLinking CXX shared library libdummy_topics.so[0m
+[12.335s] [ 68%] Built target dummy_topics
+[12.773s] [ 71%] [32m[1mLinking CXX static library libpcl_ros_tf.a[0m
+[12.827s] [ 71%] Built target pcl_ros_tf
+[12.848s] [35m[1mConsolidate compiler generated dependencies of target pcl_ros_filters[0m
+[12.901s] [ 77%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/filter.cpp.o[0m
+[12.901s] [ 77%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/extract_indices.cpp.o[0m
+[12.902s] [ 80%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/passthrough.cpp.o[0m
+[12.904s] [ 82%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/project_inliers.cpp.o[0m
+[12.905s] [ 85%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/radius_outlier_removal.cpp.o[0m
+[12.906s] [ 88%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/statistical_outlier_removal.cpp.o[0m
+[12.907s] [ 91%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/voxel_grid.cpp.o[0m
+[12.908s] [ 94%] [32mBuilding CXX object CMakeFiles/pcl_ros_filters.dir/src/pcl_ros/filters/crop_box.cpp.o[0m
+[17.218s] [ 97%] [32m[1mLinking CXX shared library libpointcloud_to_pcd_lib.so[0m
+[18.066s] [ 97%] Built target pointcloud_to_pcd_lib
+[28.838s] [100%] [32m[1mLinking CXX shared library libpcl_ros_filters.so[0m
+[32.584s] [100%] Built target pcl_ros_filters
+[32.598s] Invoked command in '/home/ntu-user/ros2_ws/build/pcl_ros' returned '0': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/pcl_ros -- -j32 -l32
+[32.599s] Invoking command in '/home/ntu-user/ros2_ws/build/pcl_ros': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/pcl_ros
+[32.607s] -- Install configuration: ""
+[32.607s] -- Execute custom install script
+[32.609s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_extract_indices_node
+[32.618s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_passthrough_node
+[32.627s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_project_inliers_node
+[32.635s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_radius_outlier_removal_node
+[32.644s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_statistical_outlier_removal_node
+[32.653s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_crop_box_node
+[32.661s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/filter_voxel_grid_node
+[32.669s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/pcd_to_pointcloud
+[32.677s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/lib/pcl_ros/pointcloud_to_pcd
+[32.688s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/boundary.hpp
+[32.697s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/feature.hpp
+[32.705s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/fpfh.hpp
+[32.715s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/fpfh_omp.hpp
+[32.723s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/moment_invariants.hpp
+[32.731s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/normal_3d.hpp
+[32.739s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/normal_3d_omp.hpp
+[32.748s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/normal_3d_tbb.hpp
+[32.756s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/pfh.hpp
+[32.765s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/principal_curvatures.hpp
+[32.773s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/shot.hpp
+[32.782s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/shot_omp.hpp
+[32.791s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/features/vfh.hpp
+[32.800s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/crop_box.hpp
+[32.811s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/extract_indices.hpp
+[32.821s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/filter.hpp
+[32.829s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/passthrough.hpp
+[32.837s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/project_inliers.hpp
+[32.846s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/radius_outlier_removal.hpp
+[32.855s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/statistical_outlier_removal.hpp
+[32.864s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/filters/voxel_grid.hpp
+[32.873s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/impl/transforms.hpp
+[32.882s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/io/bag_io.hpp
+[32.890s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/io/concatenate_data.hpp
+[32.899s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/io/concatenate_fields.hpp
+[32.908s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/io/pcd_io.hpp
+[32.917s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/pcl_node.hpp
+[32.926s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/point_cloud.hpp
+[32.934s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/publisher.hpp
+[32.943s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/segmentation/extract_clusters.hpp
+[32.952s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/segmentation/extract_polygonal_prism_data.hpp
+[32.961s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/segmentation/sac_segmentation.hpp
+[32.970s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/segmentation/segment_differences.hpp
+[32.979s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/surface/convex_hull.hpp
+[32.988s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/surface/moving_least_squares.hpp
+[32.997s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/include/pcl_ros/pcl_ros/transforms.hpp
+[33.008s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/plugins/nodelet/libpcl_ros_features.xml
+[33.017s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/plugins/nodelet/libpcl_ros_filters.xml
+[33.025s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/plugins/nodelet/libpcl_ros_io.xml
+[33.035s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/plugins/nodelet/libpcl_ros_segmentation.xml
+[33.044s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/plugins/nodelet/libpcl_ros_surface.xml
+[33.055s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/data/.gitignore
+[33.065s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/features/sample_normal_3d.launch
+[33.075s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/filters/config/statistical_outlier_removal.rviz
+[33.085s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/filters/config/voxel_grid.rviz
+[33.094s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/filters/sample_statistical_outlier_removal.launch
+[33.103s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/filters/sample_voxel_grid.launch
+[33.113s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/io/sample_concatenate_data.launch
+[33.122s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/segmentation/sample_extract_clusters.launch
+[33.131s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/samples/pcl_ros/surface/sample_convex_hull.launch
+[33.140s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/environment/library_path.sh
+[33.149s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/environment/library_path.dsv
+[33.159s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/ament_index/resource_index/package_run_dependencies/pcl_ros
+[33.168s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/ament_index/resource_index/parent_prefix_path/pcl_ros
+[33.177s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/environment/ament_prefix_path.sh
+[33.186s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/environment/ament_prefix_path.dsv
+[33.195s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/environment/path.sh
+[33.203s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/environment/path.dsv
+[33.212s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/local_setup.bash
+[33.221s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/local_setup.sh
+[33.230s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/local_setup.zsh
+[33.238s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/local_setup.dsv
+[33.246s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/package.dsv
+[33.255s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/ament_index/resource_index/packages/pcl_ros
+[33.265s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/ament_index/resource_index/rclcpp_components/pcl_ros
+[33.274s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[33.283s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/ament_cmake_export_libraries-extras.cmake
+[33.291s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/ament_cmake_export_targets-extras.cmake
+[33.300s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[33.309s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/pcl_rosConfig.cmake
+[33.317s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/pcl_rosConfig-version.cmake
+[33.326s] -- Symlinking: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/package.xml
+[33.334s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_ros/lib/libpcl_ros_tf.a
+[33.337s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_ros/lib/libpcd_to_pointcloud_lib.so
+[33.339s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_ros/lib/libpcd_to_pointcloud_lib.so" to ""
+[33.339s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_ros/lib/libpcl_ros_filters.so
+[33.349s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_ros/lib/libpcl_ros_filters.so" to ""
+[33.349s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_ros/lib/libpointcloud_to_pcd_lib.so
+[33.356s] -- Set runtime path of "/home/ntu-user/ros2_ws/install/pcl_ros/lib/libpointcloud_to_pcd_lib.so" to ""
+[33.356s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/export_pcl_rosExport.cmake
+[33.356s] -- Installing: /home/ntu-user/ros2_ws/install/pcl_ros/share/pcl_ros/cmake/export_pcl_rosExport-noconfig.cmake
+[33.359s] Invoked command in '/home/ntu-user/ros2_ws/build/pcl_ros' returned '0': AMENT_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu-user/ros2_ws/install/pcl_conversions:/home/ntu-user/ros2_ws/install/pcl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu-user/ros2_ws/install/pcl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu-user/ros2_ws/install/pcl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/pcl_ros

@@ -1,0 +1,1 @@
+/home/ntu-user/ros2_ws/build/portfolio3_pkg/ament_cmake_core/portfolio3_pkgConfig.cmake

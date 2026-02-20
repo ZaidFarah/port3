@@ -1,0 +1,180 @@
+[0.039s] Invoking command in '/home/ntu-user/ros2_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/octomap_msgs -- -j32 -l32
+[0.106s] [  1%] Built target octomap_msgs__cpp
+[0.114s] [ 12%] Built target octomap_msgs__rosidl_generator_c
+[0.120s] [ 12%] Built target ament_cmake_python_symlink_octomap_msgs
+[0.143s] [ 23%] Built target octomap_msgs__rosidl_typesupport_cpp
+[0.144s] [ 34%] Built target octomap_msgs__rosidl_typesupport_introspection_c
+[0.144s] [ 45%] Built target octomap_msgs__rosidl_typesupport_c
+[0.145s] [ 56%] Built target octomap_msgs__rosidl_typesupport_fastrtps_c
+[0.149s] [ 67%] Built target octomap_msgs__rosidl_typesupport_introspection_cpp
+[0.150s] [ 78%] Built target octomap_msgs__rosidl_typesupport_fastrtps_cpp
+[0.178s] [ 78%] Built target octomap_msgs
+[0.207s] [ 80%] Built target octomap_msgs__py
+[0.234s] [ 89%] Built target octomap_msgs__rosidl_generator_py
+[0.262s] [ 92%] Built target octomap_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.262s] [ 96%] Built target octomap_msgs__rosidl_typesupport_introspection_c__pyext
+[0.263s] [100%] Built target octomap_msgs__rosidl_typesupport_c__pyext
+[0.397s] running egg_info
+[0.398s] writing octomap_msgs.egg-info/PKG-INFO
+[0.400s] writing dependency_links to octomap_msgs.egg-info/dependency_links.txt
+[0.400s] writing top-level names to octomap_msgs.egg-info/top_level.txt
+[0.401s] reading manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[0.402s] writing manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[0.432s] [100%] Built target ament_cmake_python_build_octomap_msgs_egg
+[0.446s] Invoked command in '/home/ntu-user/ros2_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/octomap_msgs -- -j32 -l32
+[0.451s] Invoking command in '/home/ntu-user/ros2_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/octomap_msgs
+[0.462s] -- Install configuration: ""
+[0.466s] -- Execute custom install script
+[0.466s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/ament_index/resource_index/rosidl_interfaces/octomap_msgs
+[0.469s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__functions.h
+[0.469s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__struct.h
+[0.469s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.h
+[0.470s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__functions.h
+[0.470s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__struct.h
+[0.470s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.h
+[0.471s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap.h
+[0.471s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap_with_pose.h
+[0.473s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.473s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/bounding_box_query.h
+[0.473s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__functions.h
+[0.473s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__struct.h
+[0.473s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.h
+[0.474s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__functions.h
+[0.475s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__struct.h
+[0.475s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.h
+[0.475s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/get_octomap.h
+[0.475s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/library_path.sh
+[0.476s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/library_path.dsv
+[0.476s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_fastrtps_c.h
+[0.476s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_fastrtps_c.h
+[0.476s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.476s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_fastrtps_c.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_fastrtps_c.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_introspection_c.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_introspection_c.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_introspection_c.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_introspection_c.h
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__builder.hpp
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__struct.hpp
+[0.477s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__traits.hpp
+[0.478s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__builder.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__struct.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__traits.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap_with_pose.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/bounding_box_query.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__builder.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__struct.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__traits.hpp
+[0.481s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__builder.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__struct.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__traits.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/get_octomap.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_fastrtps_cpp.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_fastrtps_cpp.hpp
+[0.482s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_fastrtps_cpp.hpp
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_introspection_cpp.hpp
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_introspection_cpp.hpp
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_introspection_cpp.hpp
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_introspection_cpp.hpp
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/pythonpath.sh
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/pythonpath.dsv
+[0.483s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.1-py3.10.egg-info/PKG-INFO
+[0.484s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.1-py3.10.egg-info/SOURCES.txt
+[0.484s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.1-py3.10.egg-info/dependency_links.txt
+[0.484s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.1-py3.10.egg-info/top_level.txt
+[0.484s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/__init__.py
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_c.c
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/liboctomap_msgs__rosidl_generator_py.so
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/__init__.py
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap.py
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_s.c
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_with_pose.py
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_with_pose_s.c
+[0.485s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/__init__.py
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_bounding_box_query.py
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_bounding_box_query_s.c
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_get_octomap.py
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_get_octomap_s.c
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/msg/Octomap.idl
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.idl
+[0.486s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.idl
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.idl
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/msg/Octomap.msg
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.msg
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.srv
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery_Request.msg
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery_Response.msg
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.srv
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap_Request.msg
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap_Response.msg
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/ament_index/resource_index/package_run_dependencies/octomap_msgs
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/ament_index/resource_index/parent_prefix_path/octomap_msgs
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/ament_prefix_path.sh
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/ament_prefix_path.dsv
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/path.sh
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/environment/path.dsv
+[0.487s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/local_setup.bash
+[0.488s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/local_setup.sh
+[0.488s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/local_setup.zsh
+[0.488s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/local_setup.dsv
+[0.488s] -- Symlinking: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/package.dsv
+[0.492s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/ament_index/resource_index/packages/octomap_msgs
+[0.492s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake-extras.cmake
+[0.492s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.493s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.493s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[0.493s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[0.493s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.493s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.494s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgsConfig.cmake
+[0.494s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgsConfig-version.cmake
+[0.494s] -- Up-to-date symlink: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/package.xml
+[0.494s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_c.so
+[0.494s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_c.so
+[0.494s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_c.so
+[0.495s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_c.so
+[0.495s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.495s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_cpp.so
+[0.496s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_cpp.so
+[0.529s] Listing '/home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs'...
+[0.529s] Listing '/home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg'...
+[0.529s] Listing '/home/ntu-user/ros2_ws/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv'...
+[0.534s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_py.so
+[0.534s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs
+[0.535s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[0.535s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/conversions.h
+[0.535s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cExport.cmake
+[0.536s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[0.536s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.537s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cExport.cmake
+[0.537s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.537s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cExport.cmake
+[0.537s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[0.538s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cppExport.cmake
+[0.538s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.538s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.538s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[0.539s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.539s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cppExport.cmake
+[0.539s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[0.539s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_pyExport.cmake
+[0.540s] -- Up-to-date: /home/ntu-user/ros2_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_pyExport-noconfig.cmake
+[0.562s] Invoked command in '/home/ntu-user/ros2_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/octomap_msgs

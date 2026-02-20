@@ -1,0 +1,45 @@
+[0.032s] Invoking command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap -- -j32 -l32
+[0.046s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.163s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.230s] -- Configuring done
+[0.232s] -- Generating done
+[0.233s] -- Build files have been written to: /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap
+[0.254s] Invoked command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap -- -j32 -l32
+[0.256s] Invoking command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap
+[0.262s] -- Install configuration: ""
+[0.263s] -- Execute custom install script
+[0.265s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/config/single_robot_maze_sim.yaml
+[0.273s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/config/single_robot_ros_gz_bridge.yaml
+[0.281s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/config/spawn_robot.yaml
+[0.293s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/meshes/caster_wheel.dae
+[0.302s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/meshes/front_wheel.dae
+[0.312s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/meshes/jetbot_body.dae
+[0.322s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/meshes/sensors/raspi_camera.dae
+[0.332s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/meshes/sensors/sonar_hc-sr04.dae
+[0.341s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/model.config
+[0.350s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/jetbot/model.sdf
+[0.360s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/maze/meshes/hexagon.dae
+[0.369s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/maze/meshes/wall.dae
+[0.377s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/maze/model.config
+[0.386s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/models/maze/model.sdf
+[0.395s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/worlds/maze/maze.sdf
+[0.404s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/launch/maze.launch.py
+[0.413s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/launch/single_robot_sim.launch.py
+[0.421s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/launch/spawn_robot.launch.py
+[0.431s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/environment/gz_sim_resource_path.dsv
+[0.442s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ament_index/resource_index/package_run_dependencies/ntu_robotsim_octomap
+[0.451s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ament_index/resource_index/parent_prefix_path/ntu_robotsim_octomap
+[0.460s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/environment/ament_prefix_path.sh
+[0.469s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/environment/ament_prefix_path.dsv
+[0.478s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/environment/path.sh
+[0.488s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/environment/path.dsv
+[0.498s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/local_setup.bash
+[0.508s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/local_setup.sh
+[0.518s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/local_setup.zsh
+[0.526s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/local_setup.dsv
+[0.536s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/package.dsv
+[0.547s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ament_index/resource_index/packages/ntu_robotsim_octomap
+[0.558s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/cmake/ntu_robotsim_octomapConfig.cmake
+[0.567s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/cmake/ntu_robotsim_octomapConfig-version.cmake
+[0.577s] -- Symlinking: /home/ntu-user/ros2_ws/install/ntu_robotsim_octomap/share/ntu_robotsim_octomap/package.xml
+[0.588s] Invoked command in '/home/ntu-user/ros2_ws/build/ntu_robotsim_octomap' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ntu-user/ros2_ws/build/ntu_robotsim_octomap
